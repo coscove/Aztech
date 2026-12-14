@@ -38,6 +38,8 @@ image IntoThumbs:
 
 label start:
 
+    jump conference
+
     # Show a background. This uses a placeholder by default, but you can
     # add a file (named either "bg room.png" or "bg room.jpg") to the
     # images directory to show it.
@@ -340,5 +342,7 @@ label start:
     # These display lines of dialogue.
 
     # This ends the game.
+
+    jump conference
 
     return
