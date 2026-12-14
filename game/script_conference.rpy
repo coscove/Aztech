@@ -7,7 +7,7 @@ image boss_ready = "images/characters/ready.png"
 
 define B2 = Character(
     "Boss", 
-    window_background = Solid("#00000077"),
+    window_background = Solid("#000000aa"),
     color = "#b88052", 
     what_font = "Elronmonospace.ttf", 
     who_font = "NimbusRomNo9L-Reg.otf"
@@ -30,15 +30,35 @@ label conference:
     with fade 
 
     B2 "Well, if this isn't a fine howdy-you-do."
-    B2 "I've got all of you in one place."
-    B2 "This, this is great."
-    B2 "This is GREAT STUFF."
-    B2 "Are you all ready?"
-    B2 "Witness."
+    B2 "It feels like just yesterday I was writing workflows on an old scroll I rented out from a convenience store."
+    B2 "And now... well just look at us!"
+    # cheering clapping
+    B2 "Today I integrated someone."
+    B2 "I want everyone to give a warm welcome to our new solutions engineer, Susie Granger!"
+    # cheering clapping
+    B2 "She was a real heavy hitter in the interview room, so I knew we had to bring her on right away."
 
-    B2 "I want you all to close your eyes."
+    B2 "Susie, what we do here at my company, Aztech, is completely unlike the drivel that the modern man would have you believe is 'cutting-edge'."
+    B2 "We're scrappy.  We don't wait for something to happen, we MAKE it happen.  We say what we do and do what we say."
+    B2 "We integrated the past into our system to allow us to stand tall, past the dark that blankets our world."
+    B2 "I will continue to build our tower.  Brick by brick.  Horse by carriage."
+
+    B2 "Enough business."
+    B2 "I want everyone in this room to close their eyes."
 
     scene black with fade # TODO: could be eye blink transition if it exists or make a small shader lol
 
-    B2 "Now, take a sip out of the revenue stream." # TODO: mabe like sparkle sound effect with a quiet calming sound of waterfall
-    B2 "Do not fear.{p}I will not anger, for you are part of it.{p}And now, it shall be part of you too."
+    B2 "And take a sip out of the revenue stream." # TODO: mabe like sparkle sound effect with a quiet calming sound of waterfall
+    B2 "Don't worry!{p}I will not anger, for all in this room are within it.{p}And now, it shall be within you too."
+
+    scene bg_side_projector
+    show bg_side_projector_podium
+    show boss_ready behind bg_side_projector_podium: # this is from some action editor plugin i installed, do shift+p in a scene to see, let's you move stuff around like photoshop
+        subpixel True pos (0.69, 0.29) anchor (0.75, 16) matrixtransform ScaleMatrix(0.3, 0.3, 1.0) matrixcolor InvertMatrix(0.0)*ContrastMatrix(1.0)*SaturationMatrix(1.0)*BrightnessMatrix(-0.0)*HueMatrix(0.0) xpan 342.0
+    with fade 
+
+    B2 "\"Even jades fracture, even gold ruptures, even quetzal plumes tear: Not forever on earth, only a brief time here!\""
+    B2 "My friend King Nezahualcoyotl, the man who spoke this pearl, I believe, would've been happy to see us all gathered here."
+
+    B2 "Thank you everyone."
+    # cheering clapping
