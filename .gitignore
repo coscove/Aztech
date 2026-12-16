@@ -1,5 +1,4 @@
 .vscode
-*psd
 
 # Directories that Ren'Py changes files in.
 /game/saves
